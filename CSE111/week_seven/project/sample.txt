@@ -1,0 +1,5 @@
+Joy is a programming language.
+I enjoy learning Joy.
+Programming with Joy is interesting.
+Learning programming requires practice.
+Joy makes programming easier.
